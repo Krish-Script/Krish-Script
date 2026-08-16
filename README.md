@@ -4,7 +4,7 @@
 
 I am a computer science student passionate about artificial intelligence, machine learning, and building smart, practical applications. 
 
-- 🔭 I’m currently working on **TARA**, a personal offline AI assistant.
+- 🔭 I’m currently working on [TARA](https://github.com/Krish-Script/TARA), a personal offline AI assistant.
 - 🚀 I recently built an [AI SQL Assistant](https://github.com/Krish-Script/ai-sql-assistant).
 - 🌱 I’m currently diving deeper into the world of AI/ML models and architectures.
 - ⚡ Fun fact: I can build complex AI algorithms, but I absolutely refuse to eat my veggies! 🥦🚫
